@@ -63,7 +63,7 @@ Shoply/
 
 Clone the repository:
 
-git clone YOUR_REPOSITORY_URL
+git clone (https://github.com/Avliyokhulov/shoply-product-details.git)
 
 Open the project folder:
 
