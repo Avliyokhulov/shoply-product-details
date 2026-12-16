@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- style css -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- project title -->
+    <title>Shoply</title>
+</head>
+<body>  
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#">Shoply</a>
+            </div>
+            <div class="site_icons">
+                <a href="#">
+                    <img src="./images/icons/search.svg" alt="search">
+                </a>
+                <a href="#">
+                    <img src="./images/icons/user-round.svg" alt="Account">
+                </a>
+                <a href="#" class="cart_link">
+                    <img src="./images/icons/shopping-cart.svg" alt="shopping cart">
+                    <span class="cart_count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="content">
+            <nav class="breadcrumb_navigation">
+                <a href="#">Home /</a>
+                <a href="#">Electronics /</a>
+                <a href="#" class="active_link">Audio</a>
+            </nav>
+            <article class="card">
+                <div class="card_gallery">
+                    <div class="thumbnail_images">
+                        <img class="card_side_img" src="./images/product_img_front.webp" alt="headphone frontside appearance">
+                        <img class="card_side_img" src="./images/product_img-under.webp" alt="headphone underside appearance">
+                        <img class="card_side_img" src="./images/product_img-side.webp" alt="headphone side appearance">
+                        <img class="card_side_img" src="./images/product_img-corner.webp" alt="headphone cornerside appearance">
+                    </div>
+                    <div class="main_image">
+                        <img class="card_big_image" src="./images/headphone_product.webp" alt="Black wireless headphones">
+                    </div>
+                </div>
+                <div class="card_body">
+                    <div class="stock_status">
+                        <span class="card_stock_title">IN STOCK</span>
+                        <div class="product_rate_review">
+                            <div class="rating">
+                                <img src="./images/icons/star.svg" alt="rating">
+                            </div>
+                            <span>5 <sup>(124 reviews)</sup></span>
+                        </div>
+                    </div>
+                    <h1 class="card_title">Wireless Headphones</h1>
+                    <p class="card_desc">Premium sound. Pure comfort. Enjoy every moment with high-quality wireless audio.</p>
+                    <span class="card_price">1 490 000 so'm</span>
+                    <div class="card_quantity_section">
+                        <div class="card_quantity">
+                            <button type="button" aria-label="Decrease quantity" class="decrease_btn">
+                                <img src="./images/icons/minus.svg" alt="Decrease-quantity">
+                            </button>
+                            <span class="quantity_num">1</span> 
+                            <button type="button" aria-label="Increase quantity" class="increase_btn">
+                                <img src="./images/icons/plus.svg" alt="Increase-quantity">
+                            </button>
+                        </div>
+                        <div class="card_favourite_btn">
+                            <button type="button" aria-label="Add to favorites" aria-pressed="false">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="add_card_section">
+                        <button class="add_cart" type="button">
+                            <img src="./images/icons/shopping-cart.svg" alt="shopping-cart_icon">
+                            Add to cart</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <div class="cart_notification">
+        Product added to cart!
+    </div>
+
+
+    <!-- js -->
+     <script src="./js/main.js"></script>
+</body>
+</html>
