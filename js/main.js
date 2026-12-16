@@ -35,9 +35,14 @@ decreaseBtn.addEventListener('click',() => {
 sideImages.forEach((sideImage) => {
     sideImage.addEventListener('click', () => {
        const tempSrc = mainBigImage.src;
+       const tempAlt = mainBigImage.alt;
+        
 
        mainBigImage.src = sideImage.src;
+       mainBigImage.alt = sideImage.alt;
+
        sideImage.src = tempSrc;
+       sideImage.alt = tempAlt;
     });
 });
 
